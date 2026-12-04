@@ -25,3 +25,8 @@ Invalid example    25|      -5|     35 |   60
 ##Knowledge check
 * The empty results value will be 0 cause the total_minute start at 0
 * if a value is in text rather than a value I will document add a numerical value.
+
+
+
+Short Explanation of My Design:
+The reason I set Total_minute = 0 at the start is to have a clean starting point to add the numbers onto, and so that in an empty case where there is nothing to add, the output safely stays 0. I also used the >= 0 rule so that whatever value is entered for Day 1, Day 2, and Day 3, as long as it is 0 or higher, it counts as a valid number and gets added up—while any negative number like -1, -2, or -3 is rejected immediately.
