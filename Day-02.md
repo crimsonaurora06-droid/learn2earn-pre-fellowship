@@ -2,7 +2,7 @@
 
 ## Transport fare calculator 
 
-if passenger<1:
+if Number_of_passenger<1:
   return "Passenger should be at least 1."
 else:
   Total_fare = Fare_per_passenger * Number_of_passenger
